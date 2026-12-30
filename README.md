@@ -20,7 +20,7 @@ Tested on 2015 and 2021. The 2025–2027 builds are new and not tested yet: if y
 ## What is inside
 
 - **7 tracks**: from a sunny lagoon to a harbour city with a tunnel, hairpins and three shortcuts
-- **Your own track**: draw a closed polyline, type `KT`, pick it and race on it
+- **Your own track**: choose "Your own track" in the menu, click its points in the drawing and race on it. Or type `KT` and pick a closed polyline
 - Two cups, an adventure with a boss, time trials against ghosts, arena battles
 - Two players on one keyboard
 - In English, Ukrainian (українська) and Polish (polski): switch in Settings
@@ -50,7 +50,8 @@ Tested on 2015 and 2021. The 2025–2027 builds are new and not tested yet: if y
 |---|---|
 | `KK` | open the game |
 | `KX` | close it |
-| `KT` | race on a track from your drawing |
+| `KD` | draw your own track with the mouse and race on it |
+| `KT` | race on a closed polyline, spline or circle from your drawing |
 | `KEXPORT` / `KIMPORT` | send your records to a colleague / race against theirs |
 
 The game only paints over the view: it adds nothing to your drawing and never saves it.
