@@ -23,6 +23,7 @@ Tested on 2015 and 2021. The 2025–2027 builds are new and not tested yet: if y
 - **Your own track**: draw a closed polyline, type `KT`, pick it and race on it
 - Two cups, an adventure with a boss, time trials against ghosts, arena battles
 - Two players on one keyboard
+- In English, Ukrainian (українська) and Polish (polski): switch in Settings
 - A garage with engines, wheels, bodies and paint
 - **`B` hides the game** in an instant and leaves a plain drawing on screen. `F6` brings it back
 
